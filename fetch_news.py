@@ -1,6 +1,7 @@
 import glob
 import json
 import os
+import re
 import sys
 from datetime import datetime
 import feedparser
@@ -45,6 +46,44 @@ def load_sections():
 
     loaded.sort(key=lambda s: (s["order"], s["key"]))
     return loaded
+
+
+def extract_image_url(entry):
+    for attr in ("media_content", "media_thumbnail"):
+        items = getattr(entry, attr, None)
+        if isinstance(items, list):
+            for item in items:
+                url = (item.get("url") or "").strip()
+                if url and not url.lower().endswith((".svg", ".ico")):
+                    return url
+
+    enclosures = getattr(entry, "enclosures", None)
+    if isinstance(enclosures, list):
+        for enc in enclosures:
+            url = (enc.get("href") or enc.get("url") or "").strip()
+            mime = (enc.get("type") or "").lower()
+            if url and ("image" in mime or re.search(r"\.(jpg|jpeg|png|webp)(\?|$)", url, re.I)):
+                return url
+
+    html_blobs = []
+    if getattr(entry, "summary", None):
+        html_blobs.append(entry.summary)
+    content_list = getattr(entry, "content", None)
+    if isinstance(content_list, list):
+        for c in content_list:
+            if c.get("value"):
+                html_blobs.append(c["value"])
+
+    for blob in html_blobs:
+        match = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', blob, re.I)
+        if match:
+            url = match.group(1).strip()
+            if url.startswith("http") and not any(
+                bad in url.lower() for bad in ("pixel", "tracker", "1x1", "emoji", "gravatar", "feedburner")
+            ):
+                return url
+
+    return ""
 
 
 def fetch_stock_tickers():
@@ -108,6 +147,7 @@ def fetch_all_categories():
     categories_data = {}
     sections_meta = []
     total_articles = 0
+    total_images = 0
 
     for sec in sections:
         key = sec["key"]
@@ -130,17 +170,22 @@ def fetch_all_categories():
                 title = getattr(entry, "title", "").strip()
                 link = getattr(entry, "link", "").strip()
                 published = getattr(entry, "published", "Recent").strip()
+                image = extract_image_url(entry)
 
                 if not title or not link or title in seen_titles:
                     continue
 
                 seen_titles.add(title)
+                if image:
+                    total_images += 1
+
                 collected.append(
                     {
                         "title": title,
                         "link": link,
                         "source": source_name,
                         "published": published,
+                        "image": image,
                     }
                 )
                 added += 1
@@ -174,7 +219,7 @@ def fetch_all_categories():
         file.write(js_payload)
 
     print(
-        f"Done. Wrote {len(sections_meta)} sections, {total_articles} articles, and {len(stocks)} tickers to news_data.js"
+        f"Done. Wrote {len(sections_meta)} sections, {total_articles} articles ({total_images} with images), and {len(stocks)} tickers to news_data.js"
     )
 
 

@@ -17,15 +17,21 @@ function getSections() {
   return FALLBACK_SECTIONS;
 }
 
+function escapeAttr(val) {
+  return String(val || '')
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
 function buildDynamicLayout() {
   const sections = getSections();
 
-  // Clear previously injected dynamic nav links & pages if re-run
   navScroll.querySelectorAll('.nav-link[data-dynamic="true"]').forEach((el) => el.remove());
   dynamicPagesContainer.innerHTML = '';
 
   sections.forEach((sec) => {
-    // 1. Add top nav link
     const link = document.createElement('a');
     link.href = `#${sec.key}`;
     link.className = 'nav-link';
@@ -34,7 +40,6 @@ function buildDynamicLayout() {
     link.textContent = sec.label.toUpperCase();
     navScroll.appendChild(link);
 
-    // 2. Build section page container
     const sectionEl = document.createElement('section');
     sectionEl.id = `page-${sec.key}`;
     sectionEl.className = 'page-view';
@@ -73,7 +78,6 @@ function buildDynamicLayout() {
     dynamicPagesContainer.appendChild(sectionEl);
   });
 
-  // Wire click listeners for all nav links (including HOME)
   document.querySelectorAll('.nav-link').forEach((link) => {
     link.addEventListener('click', (event) => {
       event.preventDefault();
@@ -134,17 +138,23 @@ function renderCategoryHeadlines(categoryKey) {
 
   const items = data.categories[categoryKey];
   container.innerHTML = items
-    .map(
-      (item) => `
-        <a class="headline-card" href="${item.link}" target="_blank" rel="noopener noreferrer">
-          <div class="headline-title">${item.title}</div>
-          <div class="headline-meta">
-            <span>Source: ${item.source}</span>
-            <span class="date">&bull; ${item.published}</span>
+    .map((item) => {
+      const thumbHtml = item.image
+        ? `<img class="headline-thumb" src="${escapeAttr(item.image)}" alt="${escapeAttr(item.title)}" loading="lazy" onerror="this.remove()" />`
+        : '';
+      return `
+        <a class="headline-card${item.image ? ' has-thumb' : ''}" href="${escapeAttr(item.link)}" target="_blank" rel="noopener noreferrer">
+          ${thumbHtml}
+          <div class="headline-body">
+            <div class="headline-title">${item.title}</div>
+            <div class="headline-meta">
+              <span>Source: ${item.source}</span>
+              <span class="date">&bull; ${item.published}</span>
+            </div>
           </div>
         </a>
-      `
-    )
+      `;
+    })
     .join('');
 }
 
@@ -216,21 +226,33 @@ function renderHomeDashboard() {
   const cats = data.categories;
   let leadCandidate = null;
   for (const sec of sections) {
-    if (cats[sec.key] && cats[sec.key][0]) {
-      leadCandidate = cats[sec.key][0];
+    const list = cats[sec.key] || [];
+    const withImg = list.find((x) => x.image);
+    if (withImg) {
+      leadCandidate = withImg;
       break;
+    }
+    if (!leadCandidate && list[0]) {
+      leadCandidate = list[0];
     }
   }
 
   if (featuredEl && leadCandidate) {
-    featuredEl.href = leadCandidate.link;
+    const bannerHtml = leadCandidate.image
+      ? `<img class="featured-img" src="${escapeAttr(leadCandidate.image)}" alt="${escapeAttr(leadCandidate.title)}" loading="lazy" onerror="this.remove()" />`
+      : '';
+    featuredEl.href = escapeAttr(leadCandidate.link);
     featuredEl.target = '_blank';
     featuredEl.rel = 'noopener noreferrer';
+    featuredEl.classList.toggle('has-banner', Boolean(leadCandidate.image));
     featuredEl.innerHTML = `
-      <span class="pill-label">Featured Lead &bull; ${leadCandidate.source}</span>
-      <div class="featured-title">${leadCandidate.title}</div>
-      <div class="headline-meta">
-        <span class="date">${leadCandidate.published}</span>
+      ${bannerHtml}
+      <div class="featured-content">
+        <span class="pill-label">Featured Lead &bull; ${leadCandidate.source}</span>
+        <div class="featured-title">${leadCandidate.title}</div>
+        <div class="headline-meta">
+          <span class="date">${leadCandidate.published}</span>
+        </div>
       </div>
     `;
   }
@@ -242,9 +264,13 @@ function renderHomeDashboard() {
       .map((sec) => {
         const topItem = cats[sec.key] && cats[sec.key][0];
         if (!topItem) return '';
+        const imgHtml = topItem.image
+          ? `<img class="briefing-img" src="${escapeAttr(topItem.image)}" alt="${escapeAttr(topItem.title)}" loading="lazy" onerror="this.remove()" />`
+          : '';
         return `
-          <a class="briefing-card" href="${topItem.link}" target="_blank" rel="noopener noreferrer">
+          <a class="briefing-card" href="${escapeAttr(topItem.link)}" target="_blank" rel="noopener noreferrer">
             <div>
+              ${imgHtml}
               <span class="pill-label">${sec.label.toUpperCase()}</span>
               <div class="headline-title">${topItem.title}</div>
             </div>
@@ -268,17 +294,23 @@ function renderHomeDashboard() {
     });
     const topFive = combined.slice(0, 5);
     latestFiveEl.innerHTML = topFive
-      .map(
-        (item) => `
-          <a class="headline-card" href="${item.link}" target="_blank" rel="noopener noreferrer">
-            <div class="headline-title">${item.title}</div>
-            <div class="headline-meta">
-              <span>${item.desk}</span>
-              <span>&bull; ${item.source}</span>
+      .map((item) => {
+        const miniThumb = item.image
+          ? `<img class="mini-thumb" src="${escapeAttr(item.image)}" alt="${escapeAttr(item.title)}" loading="lazy" onerror="this.remove()" />`
+          : '';
+        return `
+          <a class="headline-card${item.image ? ' has-mini-thumb' : ''}" href="${escapeAttr(item.link)}" target="_blank" rel="noopener noreferrer">
+            ${miniThumb}
+            <div class="headline-body">
+              <div class="headline-title">${item.title}</div>
+              <div class="headline-meta">
+                <span>${item.desk}</span>
+                <span>&bull; ${item.source}</span>
+              </div>
             </div>
           </a>
-        `
-      )
+        `;
+      })
       .join('');
   }
 }

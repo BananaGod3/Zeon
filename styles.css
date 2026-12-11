@@ -1,0 +1,604 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #020804;
+  color: #e8f1ec;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =========================================================
+   90-DEGREE ROTATED EMERALD + WARM GOLD SPHERE BACKGROUND
+   ========================================================= */
+.bg-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 45%, #071e10 0%, #020905 68%, #000402 100%);
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 35% 30%,
+    #020a05 0%,
+    #04140a 56%,
+    #0b3b1e 80%,
+    #25a35a 94%,
+    #f6c453 100%
+  );
+  box-shadow:
+    inset 0 0 38px rgba(76, 224, 136, 0.32),
+    inset 0 0 12px rgba(246, 196, 83, 0.25),
+    0 0 65px rgba(18, 110, 56, 0.28);
+}
+
+.orb-left {
+  width: 68vw;
+  height: 68vw;
+  min-width: 560px;
+  min-height: 560px;
+  top: -18vw;
+  left: -28vw;
+  opacity: 0.92;
+}
+
+.orb-center {
+  width: 62vw;
+  height: 62vw;
+  min-width: 520px;
+  min-height: 520px;
+  top: 14vh;
+  left: 19vw;
+  box-shadow:
+    inset 0 0 32px rgba(76, 224, 136, 0.28),
+    inset 0 0 10px rgba(246, 196, 83, 0.22),
+    0 0 85px rgba(0, 0, 0, 0.88);
+}
+
+.orb-right {
+  width: 58vw;
+  height: 58vw;
+  min-width: 480px;
+  min-height: 480px;
+  bottom: -24vw;
+  right: -18vw;
+  opacity: 0.9;
+}
+
+.orb-bottom {
+  width: 46vw;
+  height: 46vw;
+  min-width: 380px;
+  min-height: 380px;
+  bottom: -28vw;
+  left: 8vw;
+  opacity: 0.65;
+}
+
+/* =========================================================
+   HEADER & GRADIENT TYPOGRAPHY
+   ========================================================= */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(3, 12, 7, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(246, 196, 83, 0.18);
+}
+
+.top-bar {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0.95rem 1.75rem 0.55rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 1.65rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(90deg, #5ee695 0%, #c8e972 52%, #f6c453 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  color: #e7c97b;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.icon-btn:hover {
+  background-color: rgba(246, 196, 83, 0.14);
+  color: #fff2cc;
+}
+
+.category-nav {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.75rem;
+}
+
+.nav-scroll {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.nav-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-link {
+  position: relative;
+  padding: 0.7rem 0.15rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  background: linear-gradient(90deg, #a7e8c0 0%, #f3d58d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  opacity: 0.78;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.nav-link:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+.nav-link.active {
+  opacity: 1;
+  font-weight: 700;
+  background: linear-gradient(90deg, #4ce088 0%, #f6c453 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: linear-gradient(90deg, #4ce088 0%, #f6c453 100%);
+}
+
+.nav-divider {
+  width: 1px;
+  height: 18px;
+  background: linear-gradient(180deg, #4ce088 0%, #f6c453 100%);
+  opacity: 0.45;
+  flex-shrink: 0;
+}
+
+/* =========================================================
+   PAGE VIEWS & CARDS
+   ========================================================= */
+.page-view {
+  min-height: calc(100vh - 96px);
+  width: 100%;
+}
+
+.page-view[hidden] {
+  display: none;
+}
+
+.section-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2.25rem 1.5rem 4rem;
+}
+
+.section-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid rgba(246, 196, 83, 0.2);
+}
+
+.section-top h1,
+.block-heading h2 {
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  background: linear-gradient(90deg, #4ce088 0%, #f6c453 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-top h1 {
+  font-size: 1.75rem;
+}
+
+.block-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.block-heading h2 {
+  font-size: 1.15rem;
+}
+
+.stocks-news-heading {
+  margin-top: 2.25rem;
+}
+
+.meta-tag {
+  font-size: 0.8rem;
+  color: #a9c7b5;
+}
+
+.home-block {
+  margin-bottom: 2.25rem;
+}
+
+.glass-surface {
+  background: rgba(6, 20, 12, 0.76);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(94, 230, 149, 0.2);
+  border-radius: 14px;
+}
+
+/* Featured Lead */
+.featured-lead {
+  padding: 1.5rem 1.65rem;
+  margin-bottom: 2.25rem;
+  background: rgba(6, 20, 12, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(246, 196, 83, 0.32);
+  border-radius: 16px;
+  display: block;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.featured-lead:hover {
+  transform: translateY(-2px);
+  border-color: rgba(246, 196, 83, 0.65);
+}
+
+.pill-label {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f6c453;
+  margin-bottom: 0.55rem;
+}
+
+.featured-title {
+  font-size: clamp(1.3rem, 2.4vw, 1.8rem);
+  font-weight: 700;
+  line-height: 1.3;
+  color: #f4faf6;
+  margin-bottom: 0.6rem;
+}
+
+/* Idea 1: 3-Column Briefing Grid */
+.briefing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.briefing-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 1.2rem;
+  background: rgba(6, 20, 12, 0.76);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(94, 230, 149, 0.2);
+  border-radius: 14px;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.briefing-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(246, 196, 83, 0.55);
+}
+
+/* Idea 3: Quick Jump Desk Cards */
+.jump-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.jump-card {
+  display: block;
+  padding: 1.1rem 1.2rem;
+  background: rgba(6, 20, 12, 0.76);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(94, 230, 149, 0.2);
+  border-radius: 12px;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.jump-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(246, 196, 83, 0.55);
+}
+
+.jump-title {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: linear-gradient(90deg, #5ee695 0%, #f6c453 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.25rem;
+}
+
+.jump-sub {
+  font-size: 0.8rem;
+  color: #a9c7b5;
+}
+
+/* Idea 4: Split Latest 5 + Daily Poll */
+.split-block {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.headline-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.compact-stack {
+  gap: 0.65rem;
+}
+
+.headline-card {
+  display: block;
+  background: rgba(6, 20, 12, 0.76);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(94, 230, 149, 0.18);
+  border-radius: 12px;
+  padding: 1.1rem 1.3rem;
+  transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.compact-stack .headline-card {
+  padding: 0.85rem 1.05rem;
+}
+
+.headline-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(246, 196, 83, 0.55);
+  background: rgba(10, 30, 18, 0.86);
+}
+
+.headline-title {
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.42;
+  color: #f2f8f4;
+  margin-bottom: 0.4rem;
+}
+
+.compact-stack .headline-title {
+  font-size: 0.94rem;
+}
+
+.headline-card:hover .headline-title,
+.briefing-card:hover .headline-title,
+.featured-lead:hover .featured-title {
+  background: linear-gradient(90deg, #7bf0a8 0%, #f6c453 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.headline-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  font-size: 0.78rem;
+  color: #e7c97b;
+}
+
+.headline-meta span.date {
+  color: #8fb09c;
+}
+
+/* Poll Card */
+.poll-card {
+  background: rgba(6, 20, 12, 0.78);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(94, 230, 149, 0.22);
+  border-radius: 14px;
+  padding: 1.2rem;
+}
+
+.poll-question {
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #f2f8f4;
+  margin-bottom: 1rem;
+}
+
+.poll-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.poll-btn {
+  text-align: left;
+  padding: 0.65rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid rgba(246, 196, 83, 0.28);
+  background: rgba(12, 34, 20, 0.75);
+  color: #e8f1ec;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.poll-btn:hover {
+  border-color: #f6c453;
+  background: rgba(24, 62, 36, 0.85);
+}
+
+.poll-btn.selected {
+  border-color: #4ce088;
+  background: rgba(37, 163, 90, 0.24);
+  color: #ffffff;
+}
+
+.poll-results {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-size: 0.8rem;
+  color: #b8d3c3;
+}
+
+.poll-bar-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.poll-bar-labels {
+  display: flex;
+  justify-content: space-between;
+}
+
+.poll-bar-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.poll-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4ce088 0%, #f6c453 100%);
+}
+
+/* Stocks Ticker Cards */
+.stocks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.9rem;
+}
+
+.ticker-card {
+  background: rgba(6, 20, 12, 0.78);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(94, 230, 149, 0.22);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+}
+
+.ticker-symbol {
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #f6c453;
+}
+
+.ticker-name {
+  font-size: 0.76rem;
+  color: #9cbba9;
+  margin-bottom: 0.55rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ticker-price {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.2rem;
+}
+
+.ticker-change {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.ticker-change.up {
+  color: #4ce088;
+}
+
+.ticker-change.down {
+  color: #ff7b6b;
+}
+
+@media (max-width: 900px) {
+  .briefing-grid,
+  .jump-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .split-block {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .briefing-grid,
+  .jump-grid {
+    grid-template-columns: 1fr;
+  }
+}

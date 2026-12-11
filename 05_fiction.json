@@ -1,0 +1,12 @@
+{
+  "key": "anime",
+  "label": "ANIME & MANGA",
+  "desc": "Anime, manga, manhwa & webtoon news",
+  "order": 5,
+  "type": "headlines",
+  "feeds": [
+    { "name": "Anime News Network", "url": "https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us" },
+    { "name": "MyAnimeList News", "url": "https://myanimelist.net/rss/news.xml" },
+    { "name": "Manga Bookshelf", "url": "https://mangabookshelf.com/feed" }
+  ]
+}

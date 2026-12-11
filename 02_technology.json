@@ -1,0 +1,11 @@
+{
+  "key": "technology",
+  "label": "TECHNOLOGY",
+  "desc": "AI, hardware & software",
+  "order": 2,
+  "type": "headlines",
+  "feeds": [
+    { "name": "BBC Technology", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml" },
+    { "name": "The Verge", "url": "https://www.theverge.com/rss/index.xml" }
+  ]
+}

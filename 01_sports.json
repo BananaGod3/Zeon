@@ -1,0 +1,11 @@
+{
+  "key": "sports",
+  "label": "SPORTS",
+  "desc": "Scores, transfers & leagues",
+  "order": 1,
+  "type": "headlines",
+  "feeds": [
+    { "name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml" },
+    { "name": "ESPN", "url": "https://www.espn.com/espn/rss/news" }
+  ]
+}

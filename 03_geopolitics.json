@@ -1,0 +1,11 @@
+{
+  "key": "geopolitics",
+  "label": "GEOPOLITICS",
+  "desc": "Diplomacy, trade & global affairs",
+  "order": 3,
+  "type": "headlines",
+  "feeds": [
+    { "name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+    { "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "key": "stocks",
+  "label": "STOCKS",
+  "desc": "Tickers & market headlines",
+  "order": 4,
+  "type": "stocks",
+  "feeds": [
+    { "name": "CNBC Markets", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20409666" },
+    { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/news/rssindex" }
+  ]
+}

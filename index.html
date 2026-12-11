@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zeon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Rotated 90-degree dark emerald & warm gold sphere background -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="orb orb-left"></div>
+    <div class="orb orb-center"></div>
+    <div class="orb orb-right"></div>
+    <div class="orb orb-bottom"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="top-bar">
+      <a href="#home" class="brand" data-page="home">Zeon</a>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" aria-label="Help">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"></path>
+            <circle cx="12" cy="16.5" r="0.5" fill="currentColor"></circle>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" aria-label="Settings">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="category-nav" aria-label="Primary Categories">
+      <div class="nav-scroll">
+        <a href="#home" class="nav-link active" data-page="home">HOME</a>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <a href="#sports" class="nav-link" data-page="sports">SPORTS</a>
+        <a href="#technology" class="nav-link" data-page="technology">TECHNOLOGY</a>
+        <a href="#geopolitics" class="nav-link" data-page="geopolitics">GEOPOLITICS</a>
+        <a href="#stocks" class="nav-link" data-page="stocks">STOCKS</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HOME VIEW -->
+  <main id="page-home" class="page-view active" aria-label="Home">
+    <div class="section-container">
+      <!-- Featured Lead -->
+      <section class="featured-lead" id="home-featured"></section>
+
+      <!-- Idea 1: Top Briefing 3-Column Digest -->
+      <section class="home-block">
+        <div class="block-heading">
+          <h2>TOP BRIEFING</h2>
+          <span class="meta-tag">Lead headline per desk</span>
+        </div>
+        <div class="briefing-grid" id="home-briefing"></div>
+      </section>
+
+      <!-- Idea 3: Quick Jump Category Cards -->
+      <section class="home-block">
+        <div class="block-heading">
+          <h2>DESKS</h2>
+          <span class="meta-tag">Jump straight to a section</span>
+        </div>
+        <div class="jump-grid" id="home-jump-cards"></div>
+      </section>
+
+      <!-- Idea 4: Latest 5 Headlines + Interactive Daily Poll -->
+      <section class="home-block split-block">
+        <div class="split-left">
+          <div class="block-heading">
+            <h2>LATEST STREAM</h2>
+            <span class="meta-tag">5 most recent items</span>
+          </div>
+          <div id="home-latest-five" class="headline-stack compact-stack"></div>
+        </div>
+
+        <aside class="split-right">
+          <div class="block-heading">
+            <h2>DAILY POLL</h2>
+            <span class="meta-tag">Saved in browser</span>
+          </div>
+          <div class="poll-card" id="daily-poll">
+            <p class="poll-question">Which sector will see the sharpest move this week?</p>
+            <div class="poll-options" id="poll-options">
+              <button type="button" class="poll-btn" data-option="Equities & Stocks">Equities &amp; Stocks</button>
+              <button type="button" class="poll-btn" data-option="AI & Semiconductors">AI &amp; Semiconductors</button>
+              <button type="button" class="poll-btn" data-option="Global Geopolitics">Global Geopolitics</button>
+              <button type="button" class="poll-btn" data-option="Major Sports">Major Sports</button>
+            </div>
+            <div class="poll-results" id="poll-results"></div>
+          </div>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+  <!-- SPORTS VIEW -->
+  <section id="page-sports" class="page-view" aria-label="Sports Headlines" hidden>
+    <div class="section-container">
+      <div class="section-top">
+        <h1>SPORTS</h1>
+        <span class="meta-tag" id="sports-updated">Run fetch_news.py to load headlines</span>
+      </div>
+      <div id="sports-list" class="headline-stack"></div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGY VIEW -->
+  <section id="page-technology" class="page-view" aria-label="Technology Headlines" hidden>
+    <div class="section-container">
+      <div class="section-top">
+        <h1>TECHNOLOGY</h1>
+        <span class="meta-tag" id="technology-updated">Run fetch_news.py to load headlines</span>
+      </div>
+      <div id="technology-list" class="headline-stack"></div>
+    </div>
+  </section>
+
+  <!-- GEOPOLITICS VIEW -->
+  <section id="page-geopolitics" class="page-view" aria-label="Geopolitics Headlines" hidden>
+    <div class="section-container">
+      <div class="section-top">
+        <h1>GEOPOLITICS</h1>
+        <span class="meta-tag" id="geopolitics-updated">Run fetch_news.py to load headlines</span>
+      </div>
+      <div id="geopolitics-list" class="headline-stack"></div>
+    </div>
+  </section>
+
+  <!-- STOCKS VIEW -->
+  <section id="page-stocks" class="page-view" aria-label="Stocks Market Data and Headlines" hidden>
+    <div class="section-container">
+      <div class="section-top">
+        <h1>STOCKS</h1>
+        <span class="meta-tag" id="stocks-updated">Run fetch_news.py to load tickers &amp; headlines</span>
+      </div>
+
+      <div class="stocks-grid" id="stocks-tickers"></div>
+
+      <div class="block-heading stocks-news-heading">
+        <h2>MARKET HEADLINES</h2>
+        <span class="meta-tag">Direct links to original sources</span>
+      </div>
+      <div id="stocks-list" class="headline-stack"></div>
+    </div>
+  </section>
+
+  <!-- Generated automatically when you run fetch_news.py -->
+  <script src="news_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

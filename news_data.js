@@ -1,5 +1,5 @@
 window.ZEON_NEWS = {
-  "updated_at": "2026-12-12 00:06:38",
+  "updated_at": "2026-12-12 11:40:27",
   "sections": [
     {
       "key": "sports",
@@ -35,25 +35,25 @@ window.ZEON_NEWS = {
   "categories": {
     "sports": [
       {
-        "title": "England drawn with Colombia for 2027 Women's World Cup",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+        "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+        "link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Fri, 11 Dec 2026 17:44:45 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/854c/live/b6bcd050-f58c-11f1-a177-cdd300155b36.jpg"
+        "published": "Sat, 12 Dec 2026 04:32:38 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4840/live/6dbc4020-f5dc-11f1-ad62-0be69b23788b.jpg"
       },
       {
-        "title": "When the world stopped for Cardiff's first Battle of Britain",
-        "link": "https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss",
+        "title": "Joshua beats Fury as Cardiff superfight ends in boos",
+        "link": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Fri, 11 Dec 2026 08:47:39 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c09d/live/ff238e90-f499-11f1-95e4-7551c3b45a6e.jpg"
+        "published": "Sat, 12 Dec 2026 04:30:10 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e366/live/a13173b0-f5e3-11f1-a11e-7d1d67700488.jpg"
       },
       {
-        "title": "Coventry to file report over Man Utd delay",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
+        "title": "Littler sweeps past Kist to start Worlds title defence",
+        "link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Fri, 11 Dec 2026 15:59:58 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f38/live/fb231a40-f570-11f1-9d6e-911d62292df9.jpg"
+        "published": "Fri, 11 Dec 2026 22:52:14 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88c9/live/ec26b3b0-f5ae-11f1-a91f-914b36730f79.jpg"
       },
       {
         "title": "Rosenior, a Paris derby and the Ligue 1 title race",
@@ -63,68 +63,82 @@ window.ZEON_NEWS = {
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b015/live/45ccaff0-f3f7-11f1-a443-271e54337b63.jpg"
       },
       {
-        "title": "What time are the ringwalks? All you need to know about Fury v Joshua",
-        "link": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
+        "title": "Northampton seize victory at Stade in Champions Cup",
+        "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Fri, 11 Dec 2026 06:42:27 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e76/live/406cd0d0-e727-11f1-914b-6d226d813a52.jpg"
+        "published": "Fri, 11 Dec 2026 22:01:45 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d084/live/64c27950-f5ad-11f1-a91f-914b36730f79.jpg"
       },
       {
-        "title": "Duckett relishing 'fresh start' post Bazball",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss",
+        "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Fri, 11 Dec 2026 17:38:04 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01c9/live/101bcd00-f58c-11f1-9a25-eb54c6bfc352.jpg"
+        "published": "Fri, 11 Dec 2026 17:44:45 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c997/live/da87ec70-f5b6-11f1-8195-9b194497d3ab.jpg"
       },
       {
         "title": "'Sad and relieved at the same time' - Gukesh loses crown but gets his career back",
         "link": "https://www.espn.com/chess/story/_/id/50747512/sad-relieved-same-gukesh-loses-crown-gets-career-back",
         "source": "ESPN",
-        "published": "Fri, 11 Dec 2026 12:28:02 EST",
+        "published": "Sat, 12 Dec 2026 10:16:29 EST",
         "image": ""
       },
       {
         "title": "Sindarov beats Gukesh to become world chess champion",
         "link": "https://www.espn.com/chess/story/_/id/50740555/gukesh-sindarov-live-fide-world-chess-championship-2026-game-13-latest-updates",
         "source": "ESPN",
-        "published": "Fri, 11 Dec 2026 12:15:38 EST",
+        "published": "Sat, 12 Dec 2026 10:16:29 EST",
         "image": ""
       },
       {
-        "title": "Javokhir Sindarov caps dream year with the World Chess Championship title",
-        "link": "https://www.espn.com/chess/story/_/id/50748426/javokhir-sindarov-caps-dream-year-world-chess-championship-title",
+        "title": "Joshua defeats Fury to settle rivalry, but fans left unimpressed",
+        "link": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing",
         "source": "ESPN",
-        "published": "Fri, 11 Dec 2026 11:00:10 EST",
+        "published": "Sat, 12 Dec 2026 11:10:13 EST",
         "image": ""
       },
       {
-        "title": "Sunderland suffer 'painful' thrashing at Milan to dent Europa League hopes",
-        "link": "https://www.espn.com/football/story/_/id/50746325/regis-le-bris-sunderland-ac-milan-painful",
+        "title": "What could be next for Joshua and Fury after their heavyweight showdown?",
+        "link": "https://www.espn.com/boxing/story/_/id/50757572/joshua-fury-whats-next-rematch",
         "source": "ESPN",
-        "published": "Fri, 11 Dec 2026 12:29:43 EST",
+        "published": "Sat, 12 Dec 2026 11:10:14 EST",
         "image": ""
       },
       {
-        "title": "Sources: Nets acquiring Murphy, Poole from Pelicans for Porter, two 1st-round picks",
-        "link": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
+        "title": "Joshua after Fury win: 'Forgive me' for missing daughter's birth",
+        "link": "https://www.espn.com/boxing/story/_/id/50757205/anthony-joshua-tyson-fury-daughter",
         "source": "ESPN",
-        "published": "Fri, 11 Dec 2026 12:29:43 EST",
+        "published": "Sat, 12 Dec 2026 10:15:07 EST",
         "image": ""
       },
       {
-        "title": "'Massively disappointing': Bournemouth fall short of best-ever European start",
-        "link": "https://www.espn.com/football/story/_/id/50746457/bournemouth-uefa-europa-league-viktoria-plzen-record-europe",
+        "title": "Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
+        "link": "https://www.espn.com/football/story/_/id/50755622/enzo-fernandez-enzo-maresca-man-city",
         "source": "ESPN",
-        "published": "Fri, 11 Dec 2026 12:29:43 EST",
+        "published": "Sat, 12 Dec 2026 07:43:46 EST",
         "image": ""
       }
     ],
     "technology": [
       {
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "Sat, 12 Dec 2026 00:28:04 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
+      },
+      {
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "published": "Fri, 11 Dec 2026 21:49:15 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg"
+      },
+      {
         "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
         "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Technology",
-        "published": "Fri, 11 Dec 2026 17:19:25 GMT",
+        "published": "Fri, 11 Dec 2026 20:56:01 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg"
       },
       {
@@ -149,69 +163,83 @@ window.ZEON_NEWS = {
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg"
       },
       {
-        "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-        "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "Fri, 11 Dec 2026 11:15:53 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg"
-      },
-      {
-        "title": "Who is Time Person of The Year Dario Amodei?",
-        "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "Fri, 11 Dec 2026 04:44:15 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg"
-      },
-      {
-        "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-        "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
         "source": "The Verge",
-        "published": "2026-12-11T13:09:24-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/4119046/logitech-harmony-elite-9741.0.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "published": "2026-12-11T18:13:05-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
-        "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-        "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
+        "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+        "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
         "source": "The Verge",
-        "published": "2026-12-11T13:02:18-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ifixitsnap.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "published": "2026-12-11T16:30:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
-        "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
-        "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
+        "title": "Matic is making a robot with arms",
+        "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
         "source": "The Verge",
-        "published": "2026-12-11T12:49:08-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308381214.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "published": "2026-12-11T15:46:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
-        "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-        "link": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
+        "title": "The Verge’s 2026 holiday gift guide",
+        "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
         "source": "The Verge",
-        "published": "2026-12-11T12:23:51-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK471_Government_Surveillance_CVirginia_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "published": "2026-12-11T15:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
-        "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
-        "link": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+        "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+        "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
         "source": "The Verge",
-        "published": "2026-12-11T11:40:45-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305717997.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "published": "2026-12-11T15:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
-        "title": "The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off",
-        "link": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale",
+        "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
+        "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
         "source": "The Verge",
-        "published": "2026-12-11T10:42:37-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotoframedeals.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "published": "2026-12-11T14:55:45-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/13411783/50056_115th_BC2_181485.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       }
     ],
     "geopolitics": [
       {
-        "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 12 Dec 2026 06:02:14 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
+      },
+      {
+        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
         "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Fri, 11 Dec 2026 14:22:47 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa6a/live/f070aa50-f56a-11f1-9834-4106e3e29939.png"
+        "published": "Fri, 11 Dec 2026 22:21:56 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
+      },
+      {
+        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 12 Dec 2026 01:25:30 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
+      },
+      {
+        "title": "Senate passes funding bill to avert US government shutdown",
+        "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Sat, 12 Dec 2026 03:54:14 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
+      },
+      {
+        "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+        "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Fri, 11 Dec 2026 20:56:01 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg"
       },
       {
         "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
@@ -221,73 +249,45 @@ window.ZEON_NEWS = {
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg"
       },
       {
-        "title": "Eritreans flee to the mountains as military call-up intensifies",
-        "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 11 Dec 2026 08:02:42 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png"
-      },
-      {
-        "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-        "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 11 Dec 2026 17:03:26 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg"
-      },
-      {
-        "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-        "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 11 Dec 2026 15:11:21 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e8f6/live/7e670ce0-f544-11f1-9603-853cf5de6bc0.png"
-      },
-      {
-        "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-        "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Fri, 11 Dec 2026 12:32:25 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg"
-      },
-      {
-        "title": "Putin appears to forget Russian national anthem on live television",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss",
+        "title": "Muslim leaders respond to Milwaukee shooting",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "Fri, 11 Dec 2026 17:51:00 +0000",
+        "published": "Sat, 12 Dec 2026 05:23:26 +0000",
         "image": ""
       },
       {
-        "title": "Pope Leo meets stars ahead of Vatican Christmas concert",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/pope-leo-meets-stars-ahead-of-vatican-christmas-concert?traffic_source=rss",
+        "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+        "link": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "Fri, 11 Dec 2026 17:45:29 +0000",
+        "published": "Sat, 12 Dec 2026 04:48:51 +0000",
         "image": ""
       },
       {
-        "title": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
-        "link": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
+        "title": "US agents search Shen Yun headquarters in New York",
+        "link": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "Fri, 11 Dec 2026 17:28:49 +0000",
+        "published": "Sat, 12 Dec 2026 04:25:13 +0000",
         "image": ""
       },
       {
-        "title": "UK watchdog opens probe into BDO audits of Manchester City",
-        "link": "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss",
+        "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "Fri, 11 Dec 2026 17:22:09 +0000",
+        "published": "Sat, 12 Dec 2026 04:05:40 +0000",
         "image": ""
       },
       {
-        "title": "Chelsea’s Alonso speaks to Palmer, Rogers over reported hotel incident",
-        "link": "https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident?traffic_source=rss",
+        "title": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
+        "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "Fri, 11 Dec 2026 17:21:30 +0000",
+        "published": "Sat, 12 Dec 2026 03:41:25 +0000",
         "image": ""
       },
       {
-        "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
-        "link": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
+        "title": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
+        "link": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "Fri, 11 Dec 2026 17:20:13 +0000",
+        "published": "Sat, 12 Dec 2026 03:37:10 +0000",
         "image": ""
       }
     ],
@@ -337,6 +337,41 @@ window.ZEON_NEWS = {
     ],
     "anime": [
       {
+        "title": "Final Fantasy VII Remake Joins Fortnite in January",
+        "link": "https://www.animenewsnetwork.com/interest/2026-12-11/final-fantasy-vii-remake-joins-fortnite-in-january/.244693",
+        "source": "Anime News Network",
+        "published": "Fri, 11 Dec 2026 23:59:00 -0500",
+        "image": ""
+      },
+      {
+        "title": "North American Anime, Manga Releases, December 6-12",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
+        "source": "Anime News Network",
+        "published": "Fri, 11 Dec 2026 17:30:00 -0500",
+        "image": ""
+      },
+      {
+        "title": "Magic Knight Rayearth ‒ Episode 10",
+        "link": "https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-10/.244708",
+        "source": "Anime News Network",
+        "published": "Fri, 11 Dec 2026 16:30:00 -0500",
+        "image": ""
+      },
+      {
+        "title": "Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
+        "source": "Anime News Network",
+        "published": "Fri, 11 Dec 2026 15:00:00 -0500",
+        "image": ""
+      },
+      {
+        "title": "Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
+        "source": "Anime News Network",
+        "published": "Fri, 11 Dec 2026 14:15:53 -0500",
+        "image": ""
+      },
+      {
         "title": "Sumida Penguin Renai Hakusho TV Anime Announced Based on Observed Love Lives of Real Penguins",
         "link": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
         "source": "Anime News Network",
@@ -344,39 +379,11 @@ window.ZEON_NEWS = {
         "image": ""
       },
       {
-        "title": "Eternal Fool's Words of Wisdom Volumes 1-3 Manga Review",
-        "link": "https://www.animenewsnetwork.com/review/eternal-fool-words-of-wisdom/volumes-1-3/.244511",
-        "source": "Anime News Network",
-        "published": "Fri, 11 Dec 2026 12:00:00 -0500",
-        "image": ""
-      },
-      {
-        "title": "Ore to Yu Nii!! TV Anime's Main Promo Video Reveals More Cast, Opening Theme Song, January 10 Debut",
-        "link": "https://www.animenewsnetwork.com/news/2026-12-11/ore-to-yu-nii-tv-anime-main-promo-video-reveals-more-cast-opening-theme-song-january-10-debut/.244702",
-        "source": "Anime News Network",
-        "published": "Fri, 11 Dec 2026 11:43:11 -0500",
-        "image": ""
-      },
-      {
-        "title": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
-        "link": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
-        "source": "Anime News Network",
-        "published": "Fri, 11 Dec 2026 10:42:09 -0500",
-        "image": ""
-      },
-      {
-        "title": "Yamishibai: Japanese Ghost Stories Anime Gets 18th Season, PC Game in January",
-        "link": "https://www.animenewsnetwork.com/news/2026-12-11/yamishibai-japanese-ghost-stories-anime-gets-18th-season-pc-game-in-january/.244700",
-        "source": "Anime News Network",
-        "published": "Fri, 11 Dec 2026 10:08:55 -0500",
-        "image": ""
-      },
-      {
-        "title": "This Week in Games - Interview with Studio BON and Artist Atsushi Okada of BUZZ or DIE",
-        "link": "https://www.animenewsnetwork.com/this-week-in-games/2026-12-11/interview-with-studio-bon-and-artist-atsushi-okada-of-buzz-or-die/.244580",
-        "source": "Anime News Network",
-        "published": "Fri, 11 Dec 2026 10:00:00 -0500",
-        "image": ""
+        "title": "'Biohazard: Fragments' Anthology Announced for 2027",
+        "link": "https://myanimelist.net/news/75046665?_location=rss",
+        "source": "MyAnimeList News",
+        "published": "Fri, 11 Dec 2026 18:38:07 -0800",
+        "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797042957-231cc6e264c6fca3e96e231fb7cc56b5.jpeg"
       },
       {
         "title": "'Arcanadea' Announces Supporting Cast, Staff, Theme Songs",
@@ -412,13 +419,6 @@ window.ZEON_NEWS = {
         "source": "MyAnimeList News",
         "published": "Fri, 11 Dec 2026 00:41:56 -0800",
         "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796978387-10e766d20e35d8d63de8d4113164cd46.jpeg"
-      },
-      {
-        "title": "'Futsutsuka na Akujo dewa Gozaimasu ga Part 2' Reveals Additional Cast, Opening Theme, Main Promo",
-        "link": "https://myanimelist.net/news/75040837?_location=rss",
-        "source": "MyAnimeList News",
-        "published": "Thu, 10 Dec 2026 02:47:17 -0800",
-        "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796899349-78c7eda9cc1927978b662c3992deeac9.jpeg"
       },
       {
         "title": "Imperial Reincarnation: I Came, I Saw, I Survived, Vol. 8",
@@ -468,38 +468,38 @@ window.ZEON_NEWS = {
     {
       "symbol": "^NSEI",
       "name": "^NSEI",
-      "price": "25,719.45",
-      "change_pct": "0.00"
+      "price": "25,921.80",
+      "change_pct": "+0.79"
     },
     {
       "symbol": "^BSESN",
       "name": "^BSESN",
-      "price": "83,839.77",
-      "change_pct": "0.00"
+      "price": "84,605.19",
+      "change_pct": "+0.91"
     },
     {
       "symbol": "AAPL",
       "name": "AAPL",
-      "price": "341.33",
-      "change_pct": "-0.03"
+      "price": "338.65",
+      "change_pct": "-0.81"
     },
     {
       "symbol": "NVDA",
       "name": "NVDA",
-      "price": "128.42",
-      "change_pct": "+2.27"
+      "price": "127.53",
+      "change_pct": "+1.56"
     },
     {
       "symbol": "MSFT",
       "name": "MSFT",
-      "price": "442.20",
-      "change_pct": "+0.14"
+      "price": "439.91",
+      "change_pct": "-0.38"
     },
     {
       "symbol": "GOOGL",
       "name": "GOOGL",
-      "price": "268.23",
-      "change_pct": "-1.38"
+      "price": "268.85",
+      "change_pct": "-1.15"
     }
   ]
 };
